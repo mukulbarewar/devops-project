@@ -1,0 +1,40 @@
+*****DevOps Projects******
+
+1. DevOps Lifecycle Automation – Abode Software (Capstone Project)
+Objective: Streamline the software delivery process using a complete DevOps lifecycle approach.
+Technologies Used: Git, Docker, Jenkins, Linux, Shell Scripting
+Work Done:
+
+Designed and implemented a Git-based version control workflow to manage development and feature branches.
+
+Containerized the Node.js-based application using Docker for consistent deployment across environments.
+
+Configured Jenkins to automate build, test, and deployment stages using scripted pipelines (Jenkinsfile).
+
+Set up automated email notifications and console reports for build results.
+
+Ensured version traceability and rollback options through Git tagging and Jenkins build history.
+
+Result Achieved:
+Achieved seamless CI/CD integration that reduced deployment time, eliminated manual build steps, and improved team productivity through automation of code testing, packaging, and delivery.
+
+
+
+
+2. Scalable Deployment Pipeline with Kubernetes – Analytics Pvt. Ltd.
+Objective: Automate and scale deployment of applications across clusters using container orchestration.
+Technologies Used: Docker, Kubernetes, Jenkins, Git, YAML, Linux
+Work Done:
+
+Designed a Git-based workflow integrated with Jenkins for automated testing and continuous deployment.
+
+Built custom Docker images with application code, environment variables, and startup scripts.
+
+Deployed applications to a Kubernetes cluster with high availability (2+ replicas) using kubectl and YAML configuration files.
+
+Configured NodePort services to expose pods to external traffic and implemented health checks for auto-restart on failure.
+
+Automated the entire pipeline using Jenkins scripted pipelines to ensure rapid and repeatable deployments.
+
+Result Achieved:
+Achieved 100% automation in deployment, scaling, and rollback of containerized apps. Improved reliability, fault-tolerance, and the ability to handle higher user demand with zero-downtime deployments.
